@@ -6,22 +6,26 @@
     <title>Minhas Notas</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>Minhas Notas</h1>
+    <header>
+        <h1>📝 Minhas Notas</h1>
+        <p>Organiza as tuas ideias num só lugar.</p>
+    </header>
 
-    <p>Bem-vindo ao teu aplicativo!</p>
+    <main>
+        <section class="editor">
+            <input type="text" id="titulo" placeholder="Título da nota">
 
-    <input type="text" id="titulo" placeholder="Título da nota">
+            <textarea id="conteudo" placeholder="Escreve a tua nota aqui..."></textarea>
 
-    <textarea id="conteudo" placeholder="Escreve a tua nota..."></textarea>
+            <button id="guardar">+ Guardar nota</button>
+        </section>
 
-    <button id="guardar">Guardar Nota</button>
-
-    <div id="lista-notas"></div>
+        <h2>As minhas notas</h2>
+        <section id="listaNotas"></section>
+    </main>
 
     <script src="script.js"></script>
-
 </body>
 </html>
